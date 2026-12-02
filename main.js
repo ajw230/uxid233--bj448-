@@ -2,122 +2,123 @@ const zodiac_signs = [
     {
         start_month: 12,
         start_day: 22,
-        name: "Pansy",
+        name: "Capricorn",
         end_month: 1,
         end_day: 19,
-        sound: "audio/capricorn.mp3",
-        image: "flowers/capricorn.jpg",
+        sound: "assets/audio/capricorn.mp3",
+        image: "assets/flowers/capricorn.jpg",
         description: "Strong, determined and resilient."
     },
     {
         start_month: 1,
         start_day: 20,
-        name: "Orchid",
+        name: "Aquarius",
         end_month: 2,
         end_day: 18,
-        sound: "audio/aquarius.mp3",
-        image: "flowers/aquarius.jpg",
+        sound: "assets/audio/aquarius.mp3",
+        image: "assets/flowers/aquarius.jpg",
         description: "Independent, distinctive, and unconventional."
     },
     {
+        
         start_month: 2,
         start_day: 19,
-        name: "Water Lily",
+        name: "Pisces",
         end_month: 3,
         end_day: 20,
-        sound: "audio/pisces.mp3",
-        image: "flowers/pisces.jpg",
+        sound: "assets/audio/pisces.mp3",
+        image: "assets/flowers/pisces.jpg",
         description: "Compassionate, artistic, and intuitive."
     },
     {
         start_month: 3,
         start_day: 21,
-        name: "Honeysuckle",
+        name: "Aries",
         end_month: 4,
         end_day: 19,
-        sound: "audio/aries.mp3",
-        image: "flowers/aries.jpg",
+        sound: "assets/audio/aries.mp3",
+        image: "assets/flowers/aries.jpg",
         description: "Energetic, confident, and bold."
     },
     {
         start_month: 4,
         start_day: 20,
-        name: "Rose",
+        name: "Taurus",
         end_month: 5,
         end_day: 20,
-        sound: "audio/taurus.mp3",
-        image: "flowers/taurus.jpg",
+        sound: "assets/audio/taurus.mp3",
+        image: "assets/flowers/taurus.jpg",
         description: "Beautiful, luxurious, and sensual."
 
     },
     {
         start_month: 5,
         start_day: 21,
-        name: "Lavender",
+        name: "Gemini",
         end_month: 6,
         end_day: 20,
-        sound: "audio/gemini.mp3",
-        image: "flowers/gemini.jpg",
+        sound: "assets/audio/gemini.mp3",
+        image: "assets/flowers/gemini.jpg",
         description: "Adaptable, versatile, and expressive."
     },
     {
         start_month: 6,
         start_day: 21,
-        name: "White Rose",
+        name: "Cancer",
         end_month: 7,
         end_day: 22,
-        sound: "audio/cancer.mp3",
-        image: "flowers/cancer.jpg",
+        sound: "assets/audio/cancer.mp3",
+        image: "assets/flowers/cancer.jpg",
         description: "Caring, soft, and protective."
     },
     {
         start_month: 7,
         start_day: 23,
-        name: "Sunflower",
+        name: "Leo",
         end_month: 8,
         end_day: 22,
-        sound: "audio/leo.mp3",
-        image: "flowers/leo.jpg",
+        sound: "assets/audio/leo.mp3",
+        image: "assets/flowers/leo.jpg",
         description: "Confident, generous, and enthusiastic."
     },
     {
         start_month: 8,
         start_day: 23,
-        name: "Chrysanthemum",
+        name: "Virgo",
         end_month: 9,
         end_day: 22,
-        sound: "audio/virgo.mp3",
-        image: "flowers/virgo.jpg",
+        sound: "assets/audio/virgo.mp3",
+        image: "assets/flowers/virgo.jpg",
         description: "Practical, detailed, and analytical."
     },
     {
         start_month: 9,
         start_day: 23,
-        name: "Pink Rose",
+        name: "Libra",
         end_month: 10,
         end_day: 22,
-        sound: "audio/libra.mp3",
-        image: "flowers/libra.jpg",
+        sound: "assets/audio/libra.mp3",
+        image: "assets/flowers/libra.jpg",
         description: "Elegant, beautiful, and balanced."
     },
     {
         start_month: 10,
         start_day: 23,
-        name: "Dark Red Geranium",
+        name: "Scorpio",
         end_month: 11,
         end_day: 21,
-        sound: "audio/scorpio.mp3",
-        image: "flowers/scorpio.jpg",
+        sound: "assets/audio/scorpio.mp3",
+        image: "assets/flowers/scorpio.jpg",
         description: "Passionate, intense, and mysterious."
     },
     {
         start_month: 11,
         start_day: 22,
-        name: "Carnation",
+        name: "Sagittarius",
         end_month: 12,
         end_day: 21,
-        sound: "audio/sagittarius.mp3",
-        image: "flowers/sagittarius.jpg",
+        sound: "assets/audio/sagittarius.mp3",
+        image: "assets/flowers/sagittarius.jpg",
         description: "Adventurous, optimistic, and energetic."
     }
 ];
@@ -166,8 +167,7 @@ function get_zodiac_flower(month_get, date_get) {
     const end_m_d = month_get === zodiac_sign.end_month && date_get <= zodiac_sign.end_day;
     if (start_m_d || end_m_d) {
         return zodiac_sign;
-    }
-    }
+    }    }
     return null;
 }
 
@@ -200,6 +200,9 @@ zodiac_signs.forEach(zodiac_sign => {
 
     button.textContent = zodiac_sign.name;
     button.classList.add('zodiac-button');
+
+    /* i use ai to understnad how to make my buttons look better with css */
+    button.classList.add('button');
 
     button.addEventListener('click', () => {
         show_result(zodiac_sign);
