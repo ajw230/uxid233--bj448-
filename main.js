@@ -129,6 +129,10 @@ const button = document.querySelector('#search')
 const date_input = document.querySelector('#birth-date')
 const flower_image = document.querySelector('#flower-image')
 const flower_description = document.querySelector('#flower-description')
+const help_screen = document.querySelector('#help-screen');
+const help_button = document.querySelector('#help-button');
+const close_help = document.querySelector('#close-help');
+
 function show_zodiac_flower() {
    
     console.log(`Showing zodiac flower for clicked zodiac sign`);
@@ -136,10 +140,7 @@ function show_zodiac_flower() {
 
 function open_help_screen() {
     console.log(`Opening help screen`);
-}
-
-function save_last_sign() {
-    console.log(`Saving last clicked zodiac sign`);
+    document.querySelector('#help-screen').hidden = false;
 }
 
 function show_result(zodiac_flower) {
@@ -156,7 +157,7 @@ function show_result(zodiac_flower) {
 
     play_zodiac_sound(zodiac_flower);
 }
-// I used vs code AI to show me how to make a funtion show result with the name and description */
+/* I used vs code AI to show me how to make a funtion show result with the name and description */
 
 for (let i = 0; i < zodiac_signs.length; i++) {
     console.log(`${i+1}. ${zodiac_signs[i].name}`)
@@ -188,7 +189,7 @@ button.addEventListener('click', function() {
         flower_image.alt = '';
         flower_description.textContent = 'No zodiac flower found for this date.';
     }
-    //I use the vs code AI to show me how to show my functions images and descriptions on my HTML and then I also use it to fill in the info to show my outputs
+    /* I use the vs code AI to show me how to show my functions images and descriptions on my HTML and then I also use it to fill in the info to show my outputs */
 });
 
 console.log(get_zodiac_flower(12, 25)); // Output: Pansy
@@ -200,7 +201,7 @@ zodiac_signs.forEach(zodiac_sign => {
     button.textContent = zodiac_sign.name;
     button.classList.add('zodiac-button');
 
-    // I used ai to understnad how to make my buttons look better with css */
+    /* I used ai to understand how to make my buttons look better with css */
     button.classList.add('button');
 
     button.addEventListener('click', () => {
@@ -223,10 +224,18 @@ function stop_all_sounds() {
         audio.pause();
         audio.currentTime = 0;
     }
-    // I used vs code AI to show me how to stop all sounds.
+    /* I used vs code AI to show me how to stop all sounds. */
 }
 
 function play_zodiac_sound(zodiac_flower) {
     stop_all_sounds();
     zodiac_flower.audio.play();
 }
+help_button.addEventListener('click', function() {
+    help_screen.hidden = false;
+});
+
+close_help.addEventListener('click', function() {
+    help_screen.hidden = true;
+});
+/* I used vs code AI to show me how to make a help button and close button for my help screen. */

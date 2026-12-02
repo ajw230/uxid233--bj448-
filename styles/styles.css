@@ -29,6 +29,10 @@ body {
     line-height: 1.4;
     font-weight: 400;
     text-align: center;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* I used ai to help me make sure that my backgroup image stays the same when someone opens the help page */
 
     font-family:
 	    system-ui,
@@ -92,4 +96,22 @@ img {
 .button:focus-visible {
     outline: 3px solid var(--secondary-color);
     outline-offset: 3px;
+}
+
+#help-screen {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid var(--primary-color);
+    border-radius: 20px;
+}
+
+#help-screen h2 {
+    color: var(--primary-color);
+}
+
+#help-screen p {
+    color: var(--text-color);
+    font-size: 1rem;
 }

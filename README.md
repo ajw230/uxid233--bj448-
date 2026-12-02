@@ -10,3 +10,6 @@ First download this repository, then open the project folder and open index.html
 - I use the vs code AI to show me how to show my functions images and descriptions on my HTML and then I also use it to fill in the info to show my outputs
 - I used vs code AI to show me how to stop all sounds.
 - I use Ai to expain to me why my show result function isn't working and it gave me a solution based on the code
+- I used vs code AI to show me how to make a funtion show result with the name and description
+- I used vs code AI to show me how to make a help button and close button for my help screen.
+- I used ai to help me make sure that my backgroup image stays the same when someone opens the help page
