@@ -133,12 +133,15 @@ function show_zodiac_flower() {
    
     console.log(`Showing zodiac flower for clicked zodiac sign`);
 }
+
 function open_help_screen() {
     console.log(`Opening help screen`);
 }
+
 function save_last_sign() {
     console.log(`Saving last clicked zodiac sign`);
 }
+
 function show_result(zodiac_flower) {
     output.textContent =
         "Your Zodiac flower is: " +
@@ -153,9 +156,7 @@ function show_result(zodiac_flower) {
 
     play_zodiac_sound(zodiac_flower);
 }
-
-open_help_screen();
-save_last_sign();
+// I used vs code AI to show me how to make a funtion show result with the name and description */
 
 for (let i = 0; i < zodiac_signs.length; i++) {
     console.log(`${i+1}. ${zodiac_signs[i].name}`)
@@ -187,13 +188,11 @@ button.addEventListener('click', function() {
         flower_image.alt = '';
         flower_description.textContent = 'No zodiac flower found for this date.';
     }
+    //I use the vs code AI to show me how to show my functions images and descriptions on my HTML and then I also use it to fill in the info to show my outputs
 });
 
 console.log(get_zodiac_flower(12, 25)); // Output: Pansy
 console.log(get_zodiac_flower(1, 15)); // Output: Pansy
-
-
-
 
 zodiac_signs.forEach(zodiac_sign => {
     const button = document.createElement('button');
@@ -201,7 +200,7 @@ zodiac_signs.forEach(zodiac_sign => {
     button.textContent = zodiac_sign.name;
     button.classList.add('zodiac-button');
 
-    /* i use ai to understnad how to make my buttons look better with css */
+    // I used ai to understnad how to make my buttons look better with css */
     button.classList.add('button');
 
     button.addEventListener('click', () => {
@@ -224,6 +223,7 @@ function stop_all_sounds() {
         audio.pause();
         audio.currentTime = 0;
     }
+    // I used vs code AI to show me how to stop all sounds.
 }
 
 function play_zodiac_sound(zodiac_flower) {
